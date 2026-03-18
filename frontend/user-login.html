@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Login Test</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="page">
+    <section class="login-card">
+      <div class="login-copy">
+        <p class="eyebrow">Customer Auth Test</p>
+        <h1>User Login</h1>
+        <p class="subtitle">Use this page to test active vs blocked user behavior.</p>
+      </div>
+
+      <form id="userLoginForm" class="login-form">
+        <label class="field">
+          <span>Email</span>
+          <input id="userEmail" name="email" type="email" placeholder="amit@example.com" required>
+        </label>
+
+        <label class="field">
+          <span>Password</span>
+          <input id="userPassword" name="password" type="password" placeholder="123456" required>
+        </label>
+
+        <button id="userSubmitButton" type="submit">Login as User</button>
+        <p id="userMessage" class="message" aria-live="polite"></p>
+      </form>
+
+      <pre id="userTokenBox" class="response-box hidden-box">No login response yet.</pre>
+
+      <p class="alt-link">
+        Back to admin login: <a href="./index.html">Open Admin Login</a>
+      </p>
+    </section>
+  </main>
+
+  <script src="./user-login.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="dashboard-page">
+    <section class="dashboard-shell">
+      <header class="dashboard-header">
+        <div>
+          <p class="eyebrow">Ecommerce Admin</p>
+          <h1>Dashboard</h1>
+          <p class="subtitle">Authenticated admin area powered by token middleware.</p>
+        </div>
+        <button id="logoutButton" class="ghost-button" type="button">Logout</button>
+      </header>
+
+      <section class="stats-grid">
+        <article class="stat-card">
+          <p class="label">Admin Name</p>
+          <h2 id="adminName">-</h2>
+        </article>
+        <article class="stat-card">
+          <p class="label">Admin Email</p>
+          <h2 id="adminEmail">-</h2>
+        </article>
+        <article class="stat-card">
+          <p class="label">API Status</p>
+          <h2 id="apiStatus">Checking...</h2>
+        </article>
+      </section>
+
+      <section class="users-card">
+        <div class="users-head">
+          <p class="label">User Management</p>
+          <button id="refreshUsersButton" type="button">Refresh Users</button>
+        </div>
+        <p id="usersMessage" class="users-message"></p>
+        <div id="usersList" class="users-list"></div>
+      </section>
+
+      <section class="orders-card">
+        <div class="orders-head">
+          <p class="label">Order Management</p>
+          <button id="refreshOrdersButton" type="button">Refresh Orders</button>
+        </div>
+        <p id="ordersMessage" class="orders-message"></p>
+        <div id="ordersList" class="orders-list"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="./dashboard.js"></script>
+</body>
+</html>

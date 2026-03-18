@@ -1,0 +1,48 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Backend Dev Server",
+			"type": "shell",
+			"command": "npm run dev",
+			"options": {
+				"cwd": "${workspaceFolder}/backend"
+			},
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Test Register API",
+			"type": "shell",
+			"command": "powershell",
+			"args": [
+				"-NoProfile",
+				"-Command",
+				"Invoke-RestMethod -Method Post -Uri 'http://localhost:5002/api/auth/register' -ContentType 'application/json' -Body '{\"name\":\"Admin\",\"email\":\"admin@gmail.com\",\"password\":\"123456\"}' | ConvertTo-Json -Compress"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Test Register API",
+			"type": "shell",
+			"command": "powershell",
+			"args": [
+				"-NoProfile",
+				"-Command",
+				"Invoke-RestMethod -Method Post -Uri 'http://localhost:5002/api/auth/register' -ContentType 'application/json' -Body '{\"name\":\"Admin\",\"email\":\"admin@gmail.com\",\"password\":\"123456\"}' | ConvertTo-Json -Compress"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Diagnose Backend Start",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"dev"
+			],
+			"isBackground": false,
+			"group": "build"
+		}
+	]
+}
